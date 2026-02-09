@@ -1,0 +1,63 @@
+.table-hover tbody tr:hover {
+  background-color: #f1f5ff;
+  transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+.table th {
+  background: #000 !important;
+  font-weight: 600;
+  font-size: 16px !important;
+  font-family: "Roboto", sans-serif !important;
+}
+/* ============================= */
+/* REMOVE CARD HOVER ANIMATION */
+/* ============================= */
+
+.card {
+  transition: none !important;
+}
+
+.card:hover {
+  transform: none !important;
+  box-shadow: #000 !important; /* keeps original shadow, no animation */
+}
+
+/* ============================= */
+/* EXISTING STYLES (unchanged)  */
+/* ============================= */
+
+.table-hover tbody tr:hover {
+  background-color: #f1f5ff;
+  transition: none; /* remove animation */
+}
+
+.btn:hover {
+  transform: none; /* remove scaling */
+  transition: none;
+}
+
+.table th {
+  background: #000 !important;
+  font-weight: 600;
+  font-size: 16px !important;
+  font-family: "Roboto", sans-serif !important;
+}
+.ms-3 {
+    margin-left: 2rem !important;
+}
+.table-bordered th,
+.table-bordered td {
+  border: 1.5px solid #dee2e6;
+}
+
+.table thead th {
+  vertical-align: middle;
+}
+.bg-light {
+    --bs-bg-opacity: 1;
+    background-color: rgb(0 0 0 / 25%) !important;
+}
